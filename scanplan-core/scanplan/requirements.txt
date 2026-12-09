@@ -1,0 +1,4 @@
+pydantic
+ezdxf
+shapely
+pytest
